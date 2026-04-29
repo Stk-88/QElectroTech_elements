@@ -1,0 +1,65 @@
+<definition type="element" link_type="master" hotspot_x="74" hotspot_y="4" width="220" height="110" version="0.100.1">
+    <uuid uuid="{e3fb0c53-9054-4799-a32d-9324bad4b481}"/>
+    <names>
+        <name lang="de">Sanftstarter ATS01N2</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">coil</kindInformation>
+    </kindInformations>
+    <elementInformations/>
+    <description>
+        <circle x="139" y="19" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="59" y="-1" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="-70" y="29" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="-1" y="99" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="139" y="59" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="19" y="99" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="19" y="-1" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <text x="85" y="90" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="270" color="#000000" text="COM"/>
+        <circle x="-1" y="-1" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="139" y="39" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="-21" y="99" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="79" y="-1" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="-21" y="-1" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <circle x="79" y="99" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <text x="115" y="65" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="LI2"/>
+        <text x="115" y="45" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="LI1"/>
+        <text x="25" y="30" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="270" color="#000000" text="5/L3"/>
+        <text x="-65" y="64" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="R1C"/>
+        <text x="25" y="93" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="270" color="#000000" text="6/T3"/>
+        <text x="-64" y="34" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="R1A"/>
+        <text x="85" y="30" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="270" color="#000000" text="LO1"/>
+        <text x="5" y="93" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="270" color="#000000" text="4/T2"/>
+        <text x="5" y="30" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="270" color="#000000" text="3/L2"/>
+        <text x="-15" y="93" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="270" color="#000000" text="2/T1"/>
+        <rect ry="0" x="-70" y="0" antialias="false" style="line-style:normal;line-weight:normal;filling:none;color:black" width="210" height="100" rx="0"/>
+        <text x="65" y="45" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="270" color="#000000" text="BOOST"/>
+        <circle x="-71" y="59" antialias="false" style="line-style:normal;line-weight:normal;filling:HTMLGrayBlack;color:black" diameter="2"/>
+        <text x="-15" y="30" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="270" color="#000000" text="1/L1"/>
+        <text x="115" y="25" font="Sans Serif,9,-1,5,50,0,0,0,0,0" rotation="0" color="#000000" text="LI+"/>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-160" y="0" z="30" rotation="0" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_width="-1" uuid="{69d5860e-68b1-4eb6-881b-5bb514ccd436}" keep_visual_rotation="false" text_from="CompositeText" Valignment="AlignTop">
+            <text></text>
+            <info_name>formula</info_name>
+            <composite_text>%{label}</composite_text>
+        </dynamic_text>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-160" y="12" z="31" rotation="0" font="Sans Serif,9,-1,5,0,0,0,0,0,0,normal" text_width="-1" uuid="{5e86d83f-9372-4d67-b494-4283dc0ea706}" keep_visual_rotation="false" text_from="ElementInfo" Valignment="AlignTop">
+            <text></text>
+            <info_name>comment</info_name>
+        </dynamic_text>
+        <text x="-20" y="60" font="Liberation Sans,9,-1,5,75,0,0,0,0,0,Bold" rotation="0" color="#2bba0b" text="Schneider ATS01N2"/>
+        <terminal type="Generic" x="140" y="60" name="LI2" uuid="{72ed4194-d57a-4122-a4cd-0a61afe38215}" orientation="e"/>
+        <terminal type="Generic" x="-69" y="30" name="R1A" uuid="{7749e333-7b22-491e-8500-dc78a81285cd}" orientation="w"/>
+        <terminal type="Generic" x="20" y="0" name="5/L3" uuid="{ccd7dd07-735b-4332-b38e-b64e8e643dbc}" orientation="n"/>
+        <terminal type="Generic" x="140" y="40" name="LI1" uuid="{ac91b03a-c4d7-4918-9c6a-efe4cccd8505}" orientation="e"/>
+        <terminal type="Generic" x="-20" y="100" name="2/T1" uuid="{42203956-1b8c-4ce0-9f1f-607f2bb20869}" orientation="s"/>
+        <terminal type="Generic" x="80" y="0" name="LO1" uuid="{3c6dd13e-011a-45f9-8d81-8b9025a8b98a}" orientation="n"/>
+        <terminal type="Generic" x="60" y="0" name="BOOST" uuid="{f07e5071-2a4d-433d-bd18-756553b121bd}" orientation="n"/>
+        <terminal type="Generic" x="20" y="100" name="6/T3" uuid="{06bd99c9-0ca8-4437-b706-10e45efb2a30}" orientation="s"/>
+        <terminal type="Generic" x="0" y="100" name="4/T2" uuid="{7ce549e6-8704-4e99-b544-0cfcafb408ac}" orientation="s"/>
+        <terminal type="Generic" x="-70" y="60" name="R1C" uuid="{551fc549-0381-41b9-8898-91a1e8b1dd32}" orientation="w"/>
+        <terminal type="Generic" x="80" y="100" name="COM" uuid="{c6f5eda5-ef1b-46a9-9b29-142ee072c188}" orientation="s"/>
+        <terminal type="Generic" x="-20" y="0" name="1L1" uuid="{811a76aa-a034-4deb-8c77-592cb913091f}" orientation="n"/>
+        <terminal type="Generic" x="0" y="0" name="3/L2" uuid="{201ae684-a4df-49b1-976d-7fcd6a3b47f4}" orientation="n"/>
+        <terminal type="Generic" x="140" y="20" name="LI+" uuid="{1e2f5bc3-5b10-4295-9df1-7e6a786c8f7e}" orientation="e"/>
+    </description>
+</definition>

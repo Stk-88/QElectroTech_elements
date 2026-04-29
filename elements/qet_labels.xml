@@ -1,0 +1,11 @@
+<labels>
+  <category name="schneider">
+    <category name="t">
+      <prefix>T</prefix>
+    </category>
+
+    <category name="q">
+      <prefix>Q</prefix>
+    </category>
+  </category>
+</labels>
